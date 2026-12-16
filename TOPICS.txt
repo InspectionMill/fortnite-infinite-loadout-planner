@@ -1,0 +1,17 @@
+fortnite
+fortnite-windows
+fortnite-offline
+fortnite-tool
+fortnite-infinite-windows
+fortnite-infinite-offline
+fortnite-infinite-tool
+fortnite-build-planner
+fortnite-scenario-planner
+fortnite-stats-calculator
+fortnite-infinite-loadout-planner
+fortnite-loadout-builder-saved
+fortnite-gear-comparison-table
+fortnite-level-cap-tracker
+fortnite-build-history-log
+fortnite-class-setup-presets
+fortnite-stat-snapshot-notes

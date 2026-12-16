@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://inspectionmill.github.io/fortnite-infinite-loadout-planner/sitemap.xml
